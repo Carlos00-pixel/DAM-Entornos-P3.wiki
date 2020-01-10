@@ -1,10 +1,12 @@
 **Tarea para la clase Array**
+
 **Mejora 01: Número Máximo**
   1. Hay que crear un método **void**, donde no devuelva nada, 
      que se llame "máximo" y llamando al array ya creado en el 
      main. Y la salida por pantalla será: "El maximo valor 
      es:".
      Mucha suerte!! 💃 👍  
+
 **Mejora 02: Número Máximo**
   2. Hay que crear un método **void**, donde no devuelva nada, 
      que se llame "mínimo" y llamando al array ya creado en el 
@@ -12,6 +14,7 @@
      es:".
      Mucha suerte!! 💃 👍
 **Mejora 03: Mediana**  
+
   3. Hay que crear un método **void**, donde no devuelva nada, 
      que se llame "mediana" y llamando al array ya creado en
      el main. Para calcular la mediana lo primero que habrá 
@@ -20,6 +23,7 @@
      pantalla será: "La mediana es:".
      Mucha suerte!! 💃 👍 
 **Mejora 04: Media**
+
     4. Hay que crear un método **void**, donde no devuelva 
      nada, que se llame "media" y llamando al array ya 
      creado en el main. Para calcular la media tendrás que 
