@@ -5,5 +5,5 @@ Existen dos ramas: master y desarrollo. Cada boleto se realiza usando como base 
 **Tareas para cada clase**
 * [Array](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/Array)
 * [Número](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/Numero)
-* String
+* [String](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/String)
 * Decimales
