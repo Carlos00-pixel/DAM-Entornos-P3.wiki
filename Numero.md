@@ -19,5 +19,4 @@
       hay entre ese número y el 1, el bucle que quiero en este 
       método es un **do/while**. Y la salida por pantalla 
       será: "El factorial es:". 
-      
       Mucha suerte!! 👍
