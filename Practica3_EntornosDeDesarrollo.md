@@ -6,4 +6,4 @@ Existen dos ramas: master y desarrollo. Cada boleto se realiza usando como base 
 * [Array](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/Array)
 * [Número](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/Numero)
 * [String](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/String)
-* Decimales
+* [Decimales](https://github.com/Carlos00-pixel/DAM-Entornos-P3/wiki/Decimales)
