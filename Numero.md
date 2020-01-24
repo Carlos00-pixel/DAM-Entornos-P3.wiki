@@ -5,7 +5,7 @@
   5. Quiero que crees un método **void** que se 
      llame "primos" donde me diga que números dados en el main 
      son primos. Y la salida por pantalla será: "Los números 
-     primos son los siguientes:"  
+     primos son los siguientes:" (Separados por guiones)  
      Mucha suerte!! 👍
 
 **Mejora 06: Factorial**
