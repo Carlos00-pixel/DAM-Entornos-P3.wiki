@@ -8,7 +8,7 @@
      es:".
      Mucha suerte!! 👍  
 
-**Mejora 02: Número Máximo**
+**Mejora 02: Número Mínimo**
 
   2. Hay que crear un método **void**, donde no devuelva nada, 
      que se llame "mínimo" y llamando al array ya creado en el 
